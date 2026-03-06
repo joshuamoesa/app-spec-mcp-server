@@ -1,0 +1,26 @@
+{
+  "name": "app-spec-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server that exposes app specification PDFs as tools for Maia in Mendix Studio Pro",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node --env-file=.env dist/index.js",
+    "dev": "node --env-file=.env --watch --loader ts-node/esm src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.9.0",
+    "dotenv": "^16",
+    "express": "^4.18",
+    "pdf-parse": "^1.1.1",
+    "zod": "^3"
+  },
+  "devDependencies": {
+    "@types/express": "^4",
+    "@types/node": "^20",
+    "@types/pdf-parse": "^1.1.4",
+    "ts-node": "^10",
+    "typescript": "^5"
+  }
+}
